@@ -1,7 +1,7 @@
 Welcome to the HimbeertoniRaidTool wiki!
 ## What is HRT?
 This is an aspiring project to help raid leaders and raiders in general.
-Primary feature at this point in time is the Lootmaster. Where you can see your raid's equipment (at least the last state youv'e seen), compare it to BiS and see their curretn and BiS Stats. This should be a great help in distributing loot.
+Primary feature at this point in time is the Lootmaster. Where you can see your raid's equipment (at least the last state you've seen), compare it to BiS and see their current and BiS Stats. This should be a great help in distributing loot.
 
 Furthermore as part of the LootMaster there is a loot distribution tool. This can be a further aid to automate commonly used rules for who gets loot first.
 
@@ -13,7 +13,7 @@ Now you should start adding all the players in your group. You can do that manua
 Now use the handy buttons (see below) to get or update current and BiS gear of your players. 
 ![buttons](https://user-images.githubusercontent.com/7422843/184681781-7b69cdbd-e395-4add-941e-1b69d5720610.png)
 
-Get details on all your players curretn stats directly in game.
+Get details on all your players current stats directly in game.
 ![Solo View](https://user-images.githubusercontent.com/7422843/184678026-cd96d9f0-aad5-4070-a632-718b968d2ec1.png)
 
 Click one of the Buttons on top of the LootMaster to get the LootSession handler.
@@ -21,9 +21,9 @@ Click one of the Buttons on top of the LootMaster to get the LootSession handler
 
 ## Limitations
 As every tool this has it's limitations. I hope these will be overcome with time, but for now these are communicated here for you to be aware and can make informed decisions.
-* The "Update gear" button mighht not work (or even crash) in certain situations. In short: it is very helpful but be cautious
-  * Does not work if you have exaamined anything other tahn a player (companion for example) before
-  * Using it could be detactable by SE as it calls game functions
+* The "Update gear" button might not work (or even crash) in certain situations. In short: it is very helpful but be cautious
+  * Does not work if you have examined anything other than a player (companion for example) before
+  * Using it could be detectable by SE as it calls game functions
   * Sometimes the game crashes when you "Exit Game" and have used the function (no further harm)
 * For the loot distribution only worn gear can be taken into account
 
