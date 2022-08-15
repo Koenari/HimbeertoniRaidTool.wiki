@@ -12,7 +12,8 @@ This is done in such a manor to facilitate possible scenarios where even a reduc
 * _Rolling_: Uses a rolled number (0-100) to decide (higher roll wins)
 
 ### DPS > Tank > Heal
-If you use strict ruling:
+If you use strict ruling:<br>
 Melee > Caster > Physical Ranged > Tank > Healer
-without strict ruling
+
+without strict ruling<br>
 Melee > Caster = Physical Ranged > Tank > Healer
