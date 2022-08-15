@@ -2,7 +2,7 @@
 This is to shine some light on the inner workings of how loot is distributed.
 ### Need or Greed
 Players are considered for Need if the corresponding slot does not have either their BiS item or the currently distributed item.<br>
-This is done in such a manor to facilitate possible scenarios where even a reduction in item level could bbe beneficial due to beter stats.
+This is done in such a manor to facilitate possible scenarios where even a reduction in item level could be beneficial due to better stats.
 
 ### Rules used
 * _BiS > Upgrade_: Simply prefers players if the item is their BiS over people that have a different BiS
